@@ -2,8 +2,8 @@
   "schema_version": 1,
   "pack_version": "3.0.14",
   "source": "comet-ml/opik-mcp",
-  "source_commit": "c1f537897a930dfac51d31ab12e26eb732a9385a",
-  "content_digest": "7d34ebdf1fa6c12f2ccb8cd38c3337486c560ae614c1fd4d2539e15722402f2c",
+  "source_commit": "35230d57fcfcd894c751987593f1a262cf83999f",
+  "content_digest": "e782f2d5436ed2d6c84933c8f00f6806bacb5c2b77a107a8ea338b0be6b3a707",
   "skills": [
     {
       "name": "opik",
@@ -233,7 +233,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "7f6c42ff56965f01f8d97b5da076a910d8abd6dd3a85f81c6277fcd34a354482"
+          "sha256": "9939d8ecc24f005e3a34e9a0ce0271bbf6164b3e96f0f11f71ce201dae0aadf1"
         }
       ]
     },
@@ -243,7 +243,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "9de32e57df8f395f3f8f92a3d37c10a117c501b79c18574d0a2c5f252c7bb8e4"
+          "sha256": "19785091d38ae3809c3feb702a8bae63bdf7e792fc83d1fe98e965d5e213cabb"
         },
         {
           "path": "references/examples.md",
