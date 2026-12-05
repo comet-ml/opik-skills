@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "pack_version": "3.0.14",
+  "pack_version": "3.0.15",
   "source": "comet-ml/opik-mcp",
-  "source_commit": "35230d57fcfcd894c751987593f1a262cf83999f",
-  "content_digest": "e782f2d5436ed2d6c84933c8f00f6806bacb5c2b77a107a8ea338b0be6b3a707",
+  "source_commit": "545a6cef8129245d0b89c2dccd8407a9e62c2925",
+  "content_digest": "662b197b8f388ed388c683d34ca79ea27efafa05faaf6aa53815feb7061fcfb3",
   "skills": [
     {
       "name": "opik",
@@ -23,11 +23,11 @@
         },
         {
           "path": "references/evaluation-datasets.md",
-          "sha256": "2f6d0cd2c864081dfc0cc1a83e24b26fc059c09b717097559145840388b9ed33"
+          "sha256": "34f6756ffcaa60fbb5c0f2addcb032678d09d34162d00b2ec5dc48615769070b"
         },
         {
           "path": "references/evaluation-test-suites.md",
-          "sha256": "013ab9f4dc9fd5121d4a2248fae484d6602093619632b39b72de92d7450e31b0"
+          "sha256": "91bc19e37e185e9dfb41243b2101627efb082af32444d40bd5077c38e4642834"
         },
         {
           "path": "references/integrations.md",
@@ -75,7 +75,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "97302ed08411894f9d6f17d90c5f3eb452d35d6dd050196f50897e3b526068c9"
+          "sha256": "8bb8cd223c056bc1289e0b7edbdb35e707f625c4f1b30fb709344c55822c0e9c"
         },
         {
           "path": "references/examples.md",
@@ -123,7 +123,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "aa2c98084cb89fdbf734cba427a30bc5ea31a029869be7f373246cd57e27d1a3"
+          "sha256": "51ae890b5dfbf87d614bb5751d335b5a09e246ec657f877aa1cd976dc7bfda34"
         },
         {
           "path": "references/error-analysis.md",
@@ -233,7 +233,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "9939d8ecc24f005e3a34e9a0ce0271bbf6164b3e96f0f11f71ce201dae0aadf1"
+          "sha256": "726af0b6f610ef08b972cd00b03ee98876df0de24817cd5a2db175494ba39b10"
         }
       ]
     },
