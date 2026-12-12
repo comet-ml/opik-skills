@@ -2,8 +2,8 @@
   "schema_version": 1,
   "pack_version": "3.0.16",
   "source": "comet-ml/opik-mcp",
-  "source_commit": "0671b2c10fbd98ee811b2ccd57cfdfb5f3813d0f",
-  "content_digest": "13abaa8d75e2bfe7f570026dd902b855f316818dca50931bc5bc244a9d53af34",
+  "source_commit": "b4a941d82251ac70aba7677489aa0addf3f3fc36",
+  "content_digest": "2e49e36e6cefa5b248f416c98e457516a629faeb3f8d7a6e0132dba062f81433",
   "skills": [
     {
       "name": "opik",
@@ -233,7 +233,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "1ca315d27b17159bec92cfa1f51492b51ed4d3cce50287d456b4168e973dbfe5"
+          "sha256": "207f6cf98cfa56f3a8a27a65e0fe29cd8bd798dbc425efad821a07ed13d70f66"
         },
         {
           "path": "references/reading-price-sheets.md",
@@ -241,7 +241,7 @@
         },
         {
           "path": "scripts/model_prices.py",
-          "sha256": "c96b6ec0ba6e5831271abfdc8d07907c358c49ef11fefdb941a44d858c5db800"
+          "sha256": "a5cb4e896fd42f45bebe3288b567e888a9386268c45e38f60a0ef01c586cddcc"
         }
       ]
     },
