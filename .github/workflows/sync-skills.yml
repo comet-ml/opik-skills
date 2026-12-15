@@ -20,8 +20,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write        # push the sync branch
-  pull-requests: write   # open / update the sync pull request
+  contents: write        # push the sync branch (the pull request comes from the app token below)
 
 concurrency:
   group: sync-skills
@@ -138,10 +137,22 @@ jobs:
           cp incoming/index.json index.json
           rm -rf incoming pack.tar.gz upstream-index.json
 
+      # GITHUB_TOKEN may not open pull requests (org setting), so this one comes from an app.
+      - name: Mint pull request token
+        id: pr-token
+        if: steps.manifest.outputs.changed == 'true'
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.COMET_PUBLIC_CI_APP_CLIENT_ID }}
+          private-key: ${{ secrets.COMET_PUBLIC_CI_APP_PRIVATE_KEY }}
+          owner: comet-ml
+          repositories: opik-skills
+          permission-pull-requests: write
+
       - name: Open or update the sync pull request
         if: steps.manifest.outputs.changed == 'true'
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.pr-token.outputs.token }}
           UPSTREAM: ${{ steps.manifest.outputs.upstream }}
         run: |
           set -euo pipefail
