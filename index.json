@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "pack_version": "3.0.16",
+  "pack_version": "3.0.17",
   "source": "comet-ml/opik-mcp",
-  "source_commit": "b4a941d82251ac70aba7677489aa0addf3f3fc36",
-  "content_digest": "2e49e36e6cefa5b248f416c98e457516a629faeb3f8d7a6e0132dba062f81433",
+  "source_commit": "7d7b59e894036f3b851caa4b8d28f1d95e9ed328",
+  "content_digest": "91d3a051029c1b6d84a6e39fbfbb32068655a581a7690a60f3722fe41384f775",
   "skills": [
     {
       "name": "opik",
@@ -66,6 +66,28 @@
         {
           "path": "references/kit-v1.md",
           "sha256": "20e265a5605c333cfb49a9bc0371e06de8df092bf7e8b543f3b32f59b8d2ad19"
+        }
+      ]
+    },
+    {
+      "name": "opik-build-dashboards",
+      "description": "Build and change Opik dashboards — a project's dashboard or the workspace's — with sections and the built-in widgets (trace, thread and span metrics over time, stat cards, markdown notes, experiment score charts and leaderboards), placed on the dashboard grid. Writes through the Opik MCP when connected, the Opik SDK otherwise. Returns the dashboard's link and what changed. Use for \"make a dashboard for this project\", \"add a cost chart to my dashboard\", \"put latency and errors side by side\", \"add an experiment leaderboard\", \"reorganise this dashboard into sections\", \"remove this widget\". Not for a one-off question about a project's numbers or why one moved (use diagnose or explain), or for comparing two runs (use compare); custom HTML charts are built with Ollie in Opik.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ae9fe49045ab355338d868422d2d3f4ab9b2e5d2779d8a62f3f234c4499db432"
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "8c0e59f9c23fad5326365a2658bcee40365e4366c738ce4e8d8d18396f229f14"
+        },
+        {
+          "path": "references/sdk.md",
+          "sha256": "012237ea644302cb8950f4231f063f566436ce77232300ae4d436f318e0a1ba7"
+        },
+        {
+          "path": "references/widgets.md",
+          "sha256": "edbc97b7a3087a6dce45df5b3d1340c21472b97e91a6f2e5fa2220ddd27ec6ea"
         }
       ]
     },
@@ -201,7 +223,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "2773d3e5649d74771b8c15d6639a43678178d72fc5ca7ad832330726ae8abf74"
+          "sha256": "cfafebe9a53a2eb366f128ce7529e43868c974fe708e19acf457accb42149247"
         }
       ]
     },
@@ -229,19 +251,19 @@
     },
     {
       "name": "opik-price",
-      "description": "Upload an organization's own model prices to Opik's Cost center from a price sheet in any format (Excel, CSV, PDF, an email or a pasted rate card), so Opik estimates span costs at the prices the organization really pays (negotiated discounts, fine-tuned or self-hosted models) instead of public list prices. Maps the sheet's columns, converts units to dollars per 1M tokens, previews what will change (updates, new models, errors, skipped rows), saves only after the user confirms, then reads the prices back. Uses its bundled script against the Opik REST API, because the Opik MCP has no price tools yet. Use for \"upload our model prices\", \"import this rate card into Opik\", \"set our negotiated price for gpt-4o\", \"add a price for our fine-tuned model\", \"Opik's costs are wrong, here are our real prices\". Not for adding tracing (use instrument) or for explaining one trace's cost (use explain).",
+      "description": "Upload an organization's own model prices to Opik's Cost center from a price sheet in any format (Excel, CSV, PDF, an email or a pasted rate card), so Opik estimates span costs at the prices the organization really pays (negotiated discounts, fine-tuned or self-hosted models) instead of public list prices, including custom rates for usage besides tokens (web searches, images, video seconds). Maps the sheet's columns, converts units exactly, previews what will change (updates, new models, errors, skipped rows), saves only after the user confirms, then reads the prices back. Uses its bundled script against the Opik REST API, because the Opik MCP has no price tools yet. Use for \"upload our model prices\", \"import this rate card into Opik\", \"set our negotiated price for gpt-4o\", \"add a price for our fine-tuned model\", \"add our web search price\", \"Opik's costs are wrong, here are our real prices\". Not for adding tracing (use instrument) or for explaining one trace's cost (use explain).",
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "207f6cf98cfa56f3a8a27a65e0fe29cd8bd798dbc425efad821a07ed13d70f66"
+          "sha256": "c5cabdbaebdf8d1c80d9029b569988c705bd2169a299cc6765c9e9c900a7ab7a"
         },
         {
           "path": "references/reading-price-sheets.md",
-          "sha256": "dfd37380828d9b7087b12140128f3ad48d1ecd93d360c669ed06fea1f61fdcdb"
+          "sha256": "2c68cbda77c8f78d30699a868d398c69fcd9993b42072619741f0794991dfaa5"
         },
         {
           "path": "scripts/model_prices.py",
-          "sha256": "a5cb4e896fd42f45bebe3288b567e888a9386268c45e38f60a0ef01c586cddcc"
+          "sha256": "80d7f8bc405cfccb0340b6b3787c15a94d202c6ef7ccd98f3aac8c1f563ffb02"
         }
       ]
     },
